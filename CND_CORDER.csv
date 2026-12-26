@@ -110,7 +110,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 913800/11010;P1P1P1;Production Ordered;;2025-06-11;C92. Daligault, Gildas;2026-11-19;;2026-12-24;;Public;6;4Q OPPS;Nuclear;NUC
 913800/12010;P1P1P1;Production Released;;2025-06-11;C92. Daligault, Gildas;2026-11-19;;2026-12-24;;Public;6;4Q OPPS;Nuclear;NUC
 913806/1000;P1P1P1;Engineering;;2025-04-23;C11. Hubert, Jean-Charles;2027-09-29;;2027-11-29;;Public;6;ENG;Nuclear;NUC
-913806/1100;P1P1P1;Production Ordered;;2024-07-31;C92. Daligault, Gildas;2027-09-29;;2027-11-29;;Public;6;OUT Q1 2027;Nuclear;NUC
+913806/1100;P1P1P1;Production Planned;;2024-07-31;C92. Daligault, Gildas;2027-09-29;;2027-11-29;;Public;6;OUT Q1 2027;Nuclear;NUC
 913806/1500;P1P1P1;Production Released;;;C92. Daligault, Gildas;2026-11-18;;2026-11-18;;Public;6;4Q OPPS;Nuclear;NUC
 913806/2000;P1P1P1;Engineering;;2025-04-23;C11. Hubert, Jean-Charles;2027-08-27;;2027-10-27;;Public;6;ENG;Nuclear;NUC
 913806/2100;P1P1P1;Production Planned;;2024-07-31;C92. Daligault, Gildas;2027-08-27;;2027-10-27;;Public;6;OUT Q1 2027;Nuclear;NUC
@@ -128,7 +128,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 913811/1100;P1P1P1;Production Ordered;;2024-07-31;C92. Daligault, Gildas;2027-03-12;;2027-05-12;;Public;6;OUT Q1 2027;Nuclear;NUC
 913811/2000;P1P1P1;Purchase Confirmed;;2025-04-23;C11. Hubert, Jean-Charles;2027-03-26;;2027-05-26;;Public;6;27Q1;Nuclear;NUC
 913811/2100;P1P1P1;Production Planned;;2024-07-31;C92. Daligault, Gildas;2027-03-26;;2027-05-26;;Public;6;OUT Q1 2027;Nuclear;NUC
-913811/5000;P1P1P1;Purchase Confirmed;;2025-05-19;C92. Daligault, Gildas;2027-02-10;;2027-04-12;;Public;6;27Q1;Nuclear;NUC
+913811/5000;P1P1P1;Production Ordered;;2025-05-19;C92. Daligault, Gildas;2027-02-10;;2027-04-12;;Public;6;27Q1;Nuclear;NUC
 913811/6000;P1P1P1;Purchase Confirmed;;2025-05-19;C92. Daligault, Gildas;2027-02-10;;2027-04-12;;Public;6;27Q1;Nuclear;NUC
 913811/9000;P1P1P1;Engineering;EOUT;;C35. Daligault, Gildas;2027-09-15;;2027-10-13;;Public;6;ENG;Nuclear;NUC
 913811/10000;P1P1P1;Engineering;EOUT;;C35. Daligault, Gildas;2027-09-15;;2027-10-13;;Public;6;ENG;Nuclear;NUC
@@ -377,7 +377,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1010906/8000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-05-10;;2027-07-12;;Public;6;OUT Q1 2027;Nuclear;NUC
 1010906/9000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-05-10;;2027-07-12;;Public;6;OUT Q1 2027;Nuclear;NUC
 1010906/10000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-05-10;;2027-07-12;;Public;6;OUT Q1 2027;Nuclear;NUC
-1010906/11000;P1P1P1;Purchase Confirmed;;;C08. Machining;2027-05-10;;2027-07-12;;Public;6;OUT Q1 2027;Nuclear;NUC
+1010906/11000;P1P1P1;Purchase in Transit;;;C08. Machining;2027-05-10;;2027-07-12;;Public;6;OUT Q1 2027;Nuclear;NUC
 1010906/12000;P1P1P1;Production Planned;;;C35. Daligault, Gildas;2027-05-10;;2027-07-12;;Public;6;> Q1 2027;Nuclear;NUC
 1010913/1000;P1P1RB;Engineering;;2025-12-17;C11. Hubert, Jean-Charles;2027-04-30;;2027-06-30;;Public;6;> Q1 2027;Nuclear;NUC
 1010913/1030;P1P1ZZ;Engineering Issue;;;C35. Daligault, Gildas;2027-06-30;;2027-06-30;;Public;6;ENG;Nuclear;NUC
@@ -396,7 +396,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1040424/2000;P1P1P1;Purchase Ordered;;2026-04-09;C11. Hubert, Jean-Charles;2027-10-05;;2027-12-06;;Public;6;OUT Q1 2027;Nuclear;NUC
 1040424/2400;P1P1P1;Production Planned;;;C35. Daligault, Gildas;2027-10-05;;2027-12-06;;Public;6;OUT Q1 2027;Nuclear;NUC
 1040424/2410;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;;;;;Public;6;OUT Q1 2027;Nuclear;NUC
-1040424/3000;P1P1P1;Purchase Ordered;;2026-04-09;C11. Hubert, Jean-Charles;2027-03-30;;2027-05-31;;Public;6;OUT Q1 2027;Nuclear;NUC
+1040424/3000;P1P1P1;Purchase Confirmed;;2026-04-09;C11. Hubert, Jean-Charles;2027-03-30;;2027-05-31;;Public;6;OUT Q1 2027;Nuclear;NUC
 1040424/3400;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-12;;2027-01-26;;Public;6;OUT Q1 2027;Nuclear;NUC
 1040424/3410;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;;;;;Public;6;OUT Q1 2027;Nuclear;NUC
 1040424/4000;P1P1P1;Shipping;;2025-05-27;C11. Hubert, Jean-Charles;2027-01-12;;2027-01-26;;Public;6;4Q OPPS;Nuclear;NUC
@@ -453,7 +453,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1040575/11000;P1P1P1;Production Ordered;;2025-05-19;C92. Daligault, Gildas;2027-01-12;;2027-01-26;;Public;6;4Q OPPS;Nuclear;NUC
 1040575/12000;P1P1P1;Production Ordered;;2025-05-19;C92. Daligault, Gildas;2027-01-12;;2027-01-26;;Public;6;4Q OPPS;Nuclear;NUC
 1040590/1000;P1P1P1;Engineering;;2025-04-23;C11. Hubert, Jean-Charles;2027-08-05;;2027-10-06;;Public;6;ENG;Nuclear;NUC
-1040590/1200;P1P1P1;Production Ordered;;2024-11-13;C92. Daligault, Gildas;2027-08-05;;2027-10-06;;Public;6;OUT Q1 2027;Nuclear;NUC
+1040590/1200;P1P1P1;Production Planned;;2024-11-13;C92. Daligault, Gildas;2027-08-05;;2027-10-06;;Public;6;OUT Q1 2027;Nuclear;NUC
 1040590/2000;P1P1P1;Engineering;;2025-04-23;C11. Hubert, Jean-Charles;2027-12-22;;2028-02-22;;Public;6;ENG;Nuclear;NUC
 1040590/2200;P1P1P1;Production Planned;;2024-11-13;C92. Daligault, Gildas;2027-12-22;;2028-02-22;;Public;6;OUT Q1 2027;Nuclear;NUC
 1040590/3000;P1P1P1;Engineering;;2025-04-23;C11. Hubert, Jean-Charles;2027-12-22;;2028-02-22;;Public;6;ENG;Nuclear;NUC
@@ -799,7 +799,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1199404/15000;P1P1P1;Purchase Ordered;;2021-08-03;C11. Hubert, Jean-Charles;2027-06-21;;2027-07-20;;Public;4;OUT Q1 2027;Nuclear;NUC
 1199404/17000;P1P1P1;Production Released;;2021-08-03;C11. Hubert, Jean-Charles;2027-06-21;;2027-07-20;;Public;4;OUT Q1 2027;Nuclear;NUC
 1199404/45000;P1P1P1;Purchase Confirmed;;2024-12-20;C11. Hubert, Jean-Charles;2027-06-21;;2027-07-20;;Public;4;OUT Q1 2027;Nuclear;NUC
-1199404/46000;P1P1P1;Purchase Confirmed;;2024-12-20;C11. Hubert, Jean-Charles;2027-06-21;;2027-07-20;;Public;4;OUT Q1 2027;Nuclear;NUC
+1199404/46000;P1P1P1;Purchase Ordered;;2024-12-20;C11. Hubert, Jean-Charles;2027-06-21;;2027-07-20;;Public;4;OUT Q1 2027;Nuclear;NUC
 1199404/47000;P1P1P1;Purchase Confirmed;;2024-12-20;C11. Hubert, Jean-Charles;2027-06-21;;2027-07-20;;Public;4;OUT Q1 2027;Nuclear;NUC
 1199404/48000;P1P1P1;Purchase Confirmed;;2024-12-20;C11. Hubert, Jean-Charles;2027-06-21;;2027-07-20;;Public;4;OUT Q1 2027;Nuclear;NUC
 1204160/1000;P1P1ZZ;Booking;;;C35. Daligault, Gildas;;;;;Public;13;OUT Q1 2027;Commercial;PDR
@@ -1167,7 +1167,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1647584/2000;P1P1P1;Production Released;;;C08. Machining;2027-01-29;;2027-03-19;;Public;13;26W51;Aftermarket;PDRN
 1647584/8000;P1P1P1;Purchase Confirmed;;;C08. Machining;2026-12-18;;2027-03-19;;Public;13;27Q1;Aftermarket;PDRN
 1652464/23000;P1P1P1;Customer Stock;;2024-02-26;C26. Bazin, Sandrine;2027-01-12;;2027-01-26;;Public;25;27Q1;Commercial;SDR WF#22947
-1652464/24000;P1P1P1;Purchase Requisition;;2024-02-26;C26. Bazin, Sandrine;2027-01-29;;2027-01-29;;Public;25;27Q1;Commercial;SDR WF#22947
+1652464/24000;P1P1P1;Purchase Confirmed;;2024-02-26;C26. Bazin, Sandrine;2027-01-29;;2027-01-29;;Public;25;27Q1;Commercial;SDR WF#22947
 1655264/1000;P1P1P1;Customer Stock;;2024-02-27;C22. Masse, Mickael;2027-07-28;;2027-07-28;;Public;25;> Q1 2027;Commercial;SDR WF#23545
 1655264/2000;P1P1P1;Customer Stock;;2024-02-20;C10. Jacquelin, Estelle;2027-07-28;;2027-07-28;;Public;25;> Q1 2027;Commercial;SDR WF#23545
 1655264/3000;P1P1P1;Customer Stock;;2024-02-20;C10. Jacquelin, Estelle;2027-07-28;;2027-07-28;;Public;25;> Q1 2027;Commercial;SDR WF#23545
@@ -2420,7 +2420,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1879002/19000;P1P1P1;Production Released;;;C92. Daligault, Gildas;2027-01-13;;2027-01-20;;Public;4;27Q1;Aftermarket;PDRN
 1879002/20000;P1P1P1;Customer Stock;;;C35. Daligault, Gildas;2027-01-08;;2027-01-20;;Public;4;27Q1;Aftermarket;PDRN
 1879002/22000;P1P1P1;Customer Stock;;;C35. Daligault, Gildas;2027-01-13;;2027-01-20;;Public;4;27Q1;Aftermarket;PDRN
-1879002/23000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-13;;2027-01-20;;Public;4;27Q1;Aftermarket;PDRN
+1879002/23000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-13;;2027-01-20;;Public;4;27Q1;Aftermarket;PDRN
 1879002/24000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-13;;2027-01-20;;Public;4;27Q1;Aftermarket;PDRN
 1879002/25000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-13;;2027-01-20;;Public;4;27Q1;Aftermarket;PDRN
 1879068/3000;P1P1P1;Production Released;;2026-02-27;C13. Masse, Mickael;2026-12-24;;2026-12-24;;Assoco;13;26W53;Commercial;12 weeks
@@ -2790,7 +2790,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1896645/8000;P1P1P1;Purchase Confirmed;;2026-04-23;C24. Bazin, Sandrine;2029-11-14;;2029-12-12;;Public;13;> Q1 2027;Commercial;SDR WF#69252
 1896645/9000;P1P1P1;Purchase Confirmed;;2026-04-08;C35. Daligault, Gildas;2029-10-17;;2029-12-12;;Public;13;> Q1 2027;Commercial;SDR WF#69252
 1896645/10000;P1P1P1;Purchase Confirmed;;2026-04-08;C35. Daligault, Gildas;2029-10-17;;2029-12-12;;Public;13;> Q1 2027;Commercial;SDR WF#69252
-1896647/1000;P1P1P1;Purchase Ordered;;2026-04-20;C24. Bazin, Sandrine;2028-01-04;;2028-02-01;;Public;13;> Q1 2027;Commercial;SDR WF#69252
+1896647/1000;P1P1P1;Purchase Confirmed;;2026-04-20;C24. Bazin, Sandrine;2028-01-04;;2028-02-01;;Public;13;> Q1 2027;Commercial;SDR WF#69252
 1896647/2000;P1P1P1;Purchase Confirmed;;2026-04-20;C24. Bazin, Sandrine;2028-01-04;;2028-02-01;;Public;13;> Q1 2027;Commercial;SDR WF#69252
 1896647/3000;P1P1P1;Purchase Ordered;;2026-04-20;C24. Bazin, Sandrine;2028-01-04;;2028-02-01;;Public;13;> Q1 2027;Commercial;SDR WF#69252
 1896647/4000;P1P1P1;Purchase Confirmed;;2026-04-20;C24. Bazin, Sandrine;2028-01-04;;2028-02-01;;Public;13;> Q1 2027;Commercial;SDR WF#69252
@@ -3518,13 +3518,13 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1912178/3000;P1P1P1;Purchase Requisition;;2026-06-11;C24. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
 1912178/4000;P1P1P1;Purchase Requisition;;2026-06-11;C24. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
 1912178/5000;P1P1P1;Purchase Requisition;;2026-06-11;C24. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
-1912178/6000;P1P1P1;Purchase Ordered;;2026-06-11;C12. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
-1912178/7000;P1P1P1;Purchase Ordered;;2026-06-11;C12. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
+1912178/6000;P1P1P1;Purchase Requisition;;2026-06-11;C12. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
+1912178/7000;P1P1P1;Purchase Requisition;;2026-06-11;C12. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
 1912178/8000;P1P1P1;Purchase Requisition;;2026-06-11;C25. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
 1912178/9000;P1P1P1;Purchase Requisition;;2026-06-11;C24. Bazin, Sandrine;2027-10-29;;2027-12-10;;Public;13;> Q1 2027;Commercial;40 Weeks
 1912178/10000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;13;CHARGES;Commercial;40 Weeks
 1912238/1000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-10-04;;2027-11-15;;Public;13;> Q1 2027;Commercial;40 Weeks
-1912238/2000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-10-04;;2027-11-15;;Public;13;> Q1 2027;Commercial;40 Weeks
+1912238/2000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-10-04;;2027-11-15;;Public;13;> Q1 2027;Commercial;40 Weeks
 1912238/3000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-10-04;;2027-11-15;;Public;13;> Q1 2027;Commercial;40 Weeks
 1912238/4000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-10-04;;2027-11-15;;Public;13;> Q1 2027;Commercial;40 Weeks
 1912238/5000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-10-04;;2027-11-15;;Public;13;> Q1 2027;Commercial;40 Weeks
@@ -3595,16 +3595,16 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1912567/13000;P1P1P1;Purchase Confirmed;;2026-06-12;C24. Bazin, Sandrine;2027-01-15;;2027-01-22;;Public;13;27Q1;Commercial;SDR WF#73104
 1912568/1000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912568/2000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
-1912568/3000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
+1912568/3000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912568/4000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
-1912568/5000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
-1912568/6000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
+1912568/5000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
+1912568/6000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912568/7000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912568/8000;P1P1P1;Purchase Confirmed;;2026-06-12;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912568/9000;P1P1P1;Purchase Confirmed;;2026-06-12;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912568/10000;P1P1P1;Purchase Requisition;;2026-06-12;C25. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912568/11000;P1P1P1;Purchase Requisition;;2026-06-12;C25. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
-1912568/12000;P1P1P1;Purchase Requisition;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
+1912568/12000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912568/13000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912569/1000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2028-01-06;;2028-02-17;;Public;13;> Q1 2027;Commercial;SDR WF#73104
 1912569/2000;P1P1P1;Purchase Ordered;;2026-06-12;C24. Bazin, Sandrine;2028-01-06;;2028-02-17;;Public;13;> Q1 2027;Commercial;SDR WF#73104
@@ -4525,8 +4525,8 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1932677/4000;P1P1P1;Purchase Ordered;;2026-08-27;C22. Masse, Mickael;2027-08-09;;2027-10-04;;Public;13;> Q1 2027;Commercial;41 WEEKS
 1932677/5000;P1P1P1;Purchase Ordered;;2026-08-27;C22. Masse, Mickael;2027-09-10;;2027-11-05;;Public;13;> Q1 2027;Commercial;41 WEEKS
 1932677/6000;P1P1P1;Purchase Ordered;;2026-08-27;C22. Masse, Mickael;2027-09-10;;2027-11-05;;Public;13;> Q1 2027;Commercial;41 WEEKS
-1932677/7000;P1P1P1;Purchase Ordered;;2026-08-27;C22. Masse, Mickael;2027-11-09;;2028-01-04;;Public;13;> Q1 2027;Commercial;41 WEEKS
-1932677/8000;P1P1P1;Purchase Ordered;;2026-08-27;C22. Masse, Mickael;2027-11-09;;2028-01-04;;Public;13;> Q1 2027;Commercial;41 WEEKS
+1932677/7000;P1P1P1;Purchase Confirmed;;2026-08-27;C22. Masse, Mickael;2027-11-09;;2028-01-04;;Public;13;> Q1 2027;Commercial;41 WEEKS
+1932677/8000;P1P1P1;Purchase Confirmed;;2026-08-27;C22. Masse, Mickael;2027-11-09;;2028-01-04;;Public;13;> Q1 2027;Commercial;41 WEEKS
 1932677/9000;P1P1P1;Purchase Confirmed;;2026-08-27;C22. Masse, Mickael;2027-11-09;;2028-01-04;;Public;13;> Q1 2027;Commercial;41 WEEKS
 1932677/10000;P1P1P1;Purchase Confirmed;;2026-08-27;C22. Masse, Mickael;2027-11-09;;2028-01-04;;Public;13;> Q1 2027;Commercial;41 WEEKS
 1932677/11000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;13;CHARGES;Commercial;41 WEEKS
@@ -4557,7 +4557,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1933187/3000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;6;CHARGES;Commercial;SDR WF#77250
 1933202/1000;P1P1P1;Shipping;;2026-09-15;C10. Jacquelin, Estelle;2026-12-23;;2026-12-24;;Public;6;26W52;Commercial;8 WEEKS
 1933496/1000;P1P1P1;Purchase Confirmed;;;C92. Daligault, Gildas;2027-02-17;;2027-02-26;;Public;4;27Q1;Aftermarket;PDRN
-1933496/2000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2026-12-31;;2027-01-29;;Public;4;27Q1;Aftermarket;PDRN
+1933496/2000;P1P1P1;Purchase in Transit;;;C35. Daligault, Gildas;2026-12-31;;2027-01-29;;Public;4;27Q1;Aftermarket;PDRN
 1933496/3000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2026-12-18;;2027-01-29;;Public;4;27Q1;Aftermarket;PDRN
 1933496/4000;P1P1P1;Purchase Confirmed;;;C92. Daligault, Gildas;2027-01-15;;2027-01-29;;Public;4;27Q1;Aftermarket;PDRN
 1933496/5000;P1P1P1;Shipping;;;C35. Daligault, Gildas;2026-12-31;;2027-01-29;;Public;4;27Q1;Aftermarket;PDRN
@@ -4696,8 +4696,8 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1937032/120000;P1P1P1;Purchase Confirmed;;2026-09-07;C12. Bazin, Sandrine;2027-02-08;;2027-02-22;;Public;4;27Q1;Aftermarket;8 WEEKS
 1937032/121000;P1P1P1;Purchase Confirmed;;2026-09-07;C12. Bazin, Sandrine;2027-02-08;;2027-02-22;;Public;4;27Q1;Aftermarket;8 WEEKS
 1937032/122000;P1P1P1;Purchase Confirmed;;2026-09-07;C12. Bazin, Sandrine;2027-02-08;;2027-02-22;;Public;4;27Q1;Aftermarket;8 WEEKS
-1937032/123000;P1P1P1;Purchase Confirmed;;2026-09-07;C12. Bazin, Sandrine;2027-02-08;;2027-02-22;;Public;4;27Q1;Aftermarket;8 WEEKS
-1937032/124000;P1P1P1;Purchase Confirmed;;2026-09-07;C12. Bazin, Sandrine;2027-02-08;;2027-02-22;;Public;4;27Q1;Aftermarket;8 WEEKS
+1937032/123000;P1P1P1;Purchase Requisition;;2026-09-07;C12. Bazin, Sandrine;2027-02-08;;2027-02-22;;Public;4;27Q1;Aftermarket;8 WEEKS
+1937032/124000;P1P1P1;Purchase Requisition;;2026-09-07;C12. Bazin, Sandrine;2027-02-08;;2027-02-22;;Public;4;27Q1;Aftermarket;8 WEEKS
 1937032/125000;P1P1P1;Purchase Confirmed;;2026-09-07;C12. Bazin, Sandrine;2027-01-04;;2027-02-01;;Public;4;27Q1;Aftermarket;8 WEEKS
 1937032/126000;P1P1P1;Purchase Confirmed;;2026-09-07;C12. Bazin, Sandrine;2027-01-04;;2027-02-01;;Public;4;27Q1;Aftermarket;8 WEEKS
 1937032/127000;P1P1P1;Purchase Confirmed;;2026-09-07;C12. Bazin, Sandrine;2027-01-04;;2027-02-01;;Public;4;27Q1;Aftermarket;8 WEEKS
@@ -4748,32 +4748,32 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1937908/1000;P1P1P1;Purchase Ordered;;2026-09-09;C05. Jacquelin, Estelle;2027-03-15;;2027-03-26;;Public;6;27Q1;Aftermarket;VS_30W
 1937908/2000;P1P1P1;Purchase Ordered;;2026-09-22;C05. Jacquelin, Estelle;2027-03-15;;2027-03-26;;Public;6;27Q1;Aftermarket;VS_30W
 1937908/3000;P1P1P1;Purchase Ordered;;2026-09-24;C05. Jacquelin, Estelle;2027-03-15;;2027-03-26;;Public;6;27Q1;Aftermarket;VS_30W
-1937945/1000;P1P1SP;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/2000;P1P1P1;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/3000;P1P1P1;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/4000;P1P1P1;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/5000;P1P1P1;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/6000;P1P1P1;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/7000;P1P1P1;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/8000;P1P1P1;Purchase Requisition;;2026-09-02;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/9000;P1P1P1;Purchase Requisition;;2026-09-02;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/1000;P1P1SP;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/2000;P1P1P1;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/3000;P1P1P1;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/4000;P1P1P1;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/5000;P1P1P1;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/6000;P1P1P1;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/7000;P1P1P1;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/8000;P1P1P1;Purchase Confirmed;;2026-09-02;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/9000;P1P1P1;Purchase Confirmed;;2026-09-02;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
 1937945/10000;P1P1P1;Purchase Requisition;;2026-09-02;C25. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
 1937945/11000;P1P1P1;Purchase Requisition;;2026-09-02;C25. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/12000;P1P1P1;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937945/13000;P1P1P1;Purchase Requisition;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/1000;P1P1SP;Purchase Requisition;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/2000;P1P1P1;Purchase Requisition;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/3000;P1P1P1;Purchase Requisition;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/4000;P1P1P1;Purchase Requisition;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/5000;P1P1P1;Purchase Requisition;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/6000;P1P1P1;Purchase Requisition;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/7000;P1P1P1;Purchase Requisition;;2026-09-04;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/8000;P1P1P1;Purchase Requisition;;2026-09-04;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/9000;P1P1P1;Purchase Requisition;;2026-09-04;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/12000;P1P1P1;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937945/13000;P1P1P1;Purchase Ordered;;2026-09-02;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/1000;P1P1SP;Purchase Ordered;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/2000;P1P1P1;Purchase Ordered;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/3000;P1P1P1;Purchase Ordered;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/4000;P1P1P1;Purchase Ordered;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/5000;P1P1P1;Purchase Ordered;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/6000;P1P1P1;Purchase Ordered;;2026-09-03;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/7000;P1P1P1;Purchase Ordered;;2026-09-04;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/8000;P1P1P1;Purchase Confirmed;;2026-09-04;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/9000;P1P1P1;Purchase Confirmed;;2026-09-04;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
 1937946/10000;P1P1P1;Purchase Requisition;;2026-09-04;C25. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
 1937946/11000;P1P1P1;Purchase Requisition;;2026-09-04;C25. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/12000;P1P1P1;Purchase Requisition;;2026-09-04;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1937946/13000;P1P1P1;Purchase Requisition;;2026-09-04;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/12000;P1P1P1;Purchase Ordered;;2026-09-04;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1937946/13000;P1P1P1;Purchase Ordered;;2026-09-04;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
 1937947/1000;P1P1SP;Purchase Ordered;;2026-09-04;C24. Bazin, Sandrine;2027-06-22;;2027-07-20;;Public;13;> Q1 2027;Commercial;VS_40W
 1937947/2000;P1P1P1;Purchase Ordered;;2026-09-04;C24. Bazin, Sandrine;2027-06-22;;2027-07-20;;Public;13;> Q1 2027;Commercial;VS_40W
 1937947/3000;P1P1P1;Purchase Ordered;;2026-09-04;C24. Bazin, Sandrine;2027-06-22;;2027-07-20;;Public;13;> Q1 2027;Commercial;VS_40W
@@ -4807,21 +4807,21 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1937949/5000;P1P1P1;Purchase Requisition;;2026-09-08;C24. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
 1937949/6000;P1P1P1;Purchase Requisition;;2026-09-08;C24. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
 1937949/7000;P1P1P1;Purchase Requisition;;2026-09-08;C24. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
-1937949/8000;P1P1P1;Purchase Ordered;;2026-09-08;C12. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
-1937949/9000;P1P1P1;Purchase Ordered;;2026-09-08;C12. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
+1937949/8000;P1P1P1;Purchase Requisition;;2026-09-08;C12. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
+1937949/9000;P1P1P1;Purchase Requisition;;2026-09-08;C12. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
 1937949/10000;P1P1P1;Purchase Requisition;;2026-09-08;C25. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
 1937949/11000;P1P1P1;Purchase Requisition;;2026-09-08;C25. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
 1937949/12000;P1P1P1;Purchase Requisition;;2026-09-08;C24. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
 1937949/13000;P1P1P1;Purchase Requisition;;2026-09-08;C24. Bazin, Sandrine;2027-10-29;;2027-12-03;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/1000;P1P1SP;Purchase Requisition;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
-1937950/2000;P1P1P1;Purchase Requisition;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
+1937950/2000;P1P1P1;Purchase Ordered;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/3000;P1P1P1;Purchase Requisition;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/4000;P1P1P1;Purchase Requisition;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/5000;P1P1P1;Purchase Requisition;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/6000;P1P1P1;Purchase Requisition;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/7000;P1P1P1;Purchase Ordered;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
-1937950/8000;P1P1P1;Purchase Ordered;;2026-09-09;C12. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
-1937950/9000;P1P1P1;Purchase Ordered;;2026-09-09;C12. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
+1937950/8000;P1P1P1;Purchase Requisition;;2026-09-09;C12. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
+1937950/9000;P1P1P1;Purchase Requisition;;2026-09-09;C12. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/10000;P1P1P1;Purchase Requisition;;2026-09-09;C25. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/11000;P1P1P1;Purchase Requisition;;2026-09-09;C25. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
 1937950/12000;P1P1P1;Purchase Ordered;;2026-09-09;C24. Bazin, Sandrine;2027-11-10;;2027-12-01;;Public;13;> Q1 2027;Commercial;VS_40W
@@ -4874,7 +4874,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1939005/2000;P1P1P1;Purchase Confirmed;;2026-09-18;C23. Masse, Mickael;2027-05-07;;2027-05-21;;Public;6;> Q1 2027;Commercial;SDR WF#79095
 1939005/3000;P1P1P1;Purchase Ordered;;2026-09-18;C23. Masse, Mickael;2027-08-09;;2027-08-20;;Public;6;> Q1 2027;Commercial;SDR WF#79095
 1939005/4000;P1P1P1;Purchase Ordered;;2026-09-18;C23. Masse, Mickael;2027-10-07;;2027-10-21;;Public;6;> Q1 2027;Commercial;SDR WF#79095
-1939005/5000;P1P1P1;Purchase Ordered;;2026-09-18;C23. Masse, Mickael;2027-11-08;;2027-11-19;;Public;6;> Q1 2027;Commercial;SDR WF#79095
+1939005/5000;P1P1P1;Purchase Confirmed;;2026-09-18;C23. Masse, Mickael;2027-11-08;;2027-11-19;;Public;6;> Q1 2027;Commercial;SDR WF#79095
 1939005/6000;P1P1P1;Purchase Confirmed;;2026-09-18;C23. Masse, Mickael;2027-12-08;;2027-12-22;;Public;6;> Q1 2027;Commercial;SDR WF#79095
 1939005/7000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;6;CHARGES;Commercial;SDR WF#79095
 1939005/8000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;6;CHARGES;Commercial;SDR WF#79095
@@ -5437,7 +5437,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1945201/8000;P1P1P1;Purchase Ordered;;;C35. Daligault, Gildas;2027-03-19;;2027-06-18;;Public;13;> Q1 2027;Aftermarket;PDRN
 1945201/9000;P1P1P1;Production Planned;;;C35. Daligault, Gildas;2027-04-30;;2027-06-18;;Public;13;> Q1 2027;Aftermarket;PDRN
 1945201/10000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-02-25;;2027-03-19;;Public;13;> Q1 2027;Aftermarket;PDRN
-1945201/11000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-04-30;;2027-06-18;;Public;13;> Q1 2027;Aftermarket;PDRN
+1945201/11000;P1P1P1;Production Released;;;C35. Daligault, Gildas;2027-04-30;;2027-06-18;;Public;13;> Q1 2027;Aftermarket;PDRN
 1945201/12000;P1P1P1;Purchase Confirmed;;2026-10-19;C35. Daligault, Gildas;2027-01-29;;2027-02-26;;Public;13;> Q1 2027;Aftermarket;PDRN
 1945201/13000;P1P1P1;Engineering;ENGR;;C28. Machining;;;;;Public;13;> Q1 2027;Aftermarket;PDRN
 1945201/14000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-29;;2027-02-26;;Public;13;> Q1 2027;Aftermarket;PDRN
@@ -5575,7 +5575,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1947271/48000;P1P1PR;Purchase Confirmed;;2026-10-13;C35. Daligault, Gildas;2027-02-26;;2027-06-08;;Public;25;> Q1 2027;Aftermarket;EM_36W
 1947271/49000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-02-26;;2027-06-08;;Public;25;> Q1 2027;Aftermarket;EM_36W
 1947271/50000;P1P1P1;Purchase Confirmed;;2026-10-13;C35. Daligault, Gildas;2027-02-26;;2027-06-08;;Public;25;> Q1 2027;Aftermarket;EM_36W
-1947271/51000;P1P1P1;Purchase Confirmed;;2026-10-13;C35. Daligault, Gildas;2027-02-26;;2027-06-08;;Public;25;> Q1 2027;Aftermarket;EM_36W
+1947271/51000;P1P1P1;Purchase in Transit;;2026-10-13;C35. Daligault, Gildas;2027-02-26;;2027-06-08;;Public;25;> Q1 2027;Aftermarket;EM_36W
 1947271/52000;P1P1PR;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;25;> Q1 2027;Aftermarket;EM_36W
 1947271/53000;P1P1PR;Purchase Confirmed;;2026-10-13;C35. Daligault, Gildas;2027-02-26;;2027-06-08;;Public;25;> Q1 2027;Aftermarket;EM_36W
 1947271/54000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;25;CHARGES;Aftermarket;EM_36W
@@ -5639,7 +5639,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1949519/7000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;;;;;Public;4;27Q1;Aftermarket;PDRN
 1949519/8000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;;;;;Public;4;27Q1;Aftermarket;PDRN
 1949521/1000;P1P1P1;Production Ordered;;2026-10-12;C24. Bazin, Sandrine;2026-12-18;;2027-01-08;;Public;4;27Q1;Aftermarket;VS_12W
-1950156/1000;P1P1P1;Purchase Ordered;;2026-10-16;C12. Bazin, Sandrine;2027-03-24;;2027-04-21;;Public;13;> Q1 2027;Commercial;VS_28W
+1950156/1000;P1P1P1;Purchase Requisition;;2026-10-16;C12. Bazin, Sandrine;2027-03-24;;2027-04-21;;Public;13;> Q1 2027;Commercial;VS_28W
 1950156/2000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;;;;;Public;13;> Q1 2027;Commercial;VS_28W
 1950156/3000;P1P1P1;Purchase in Transit;;2026-10-15;C35. Daligault, Gildas;;;;;Public;13;> Q1 2027;Commercial;VS_28W
 1950176/1000;P1P1P1;Production Released;;2026-10-19;C24. Bazin, Sandrine;2026-12-23;;2026-12-24;;Public;6;27Q1;Commercial;WF#82271_8W
@@ -5693,8 +5693,8 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1951420/3000;P1P1P1;Purchase Confirmed;;2026-10-15;C12. Bazin, Sandrine;2027-03-05;;2027-03-19;;Public;13;> Q1 2027;Commercial;WF#81459_27W
 1951420/4000;P1P1P1;Purchase Confirmed;;2026-10-15;C12. Bazin, Sandrine;2027-03-05;;2027-03-19;;Public;13;> Q1 2027;Commercial;WF#81459_27W
 1951420/5000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;13;CHARGES;Commercial;WF#81459_27W
-1951421/1000;P1P1P1;Purchase Requisition;;2026-10-15;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
-1951421/2000;P1P1P1;Purchase Requisition;;2026-10-15;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1951421/1000;P1P1P1;Purchase Ordered;;2026-10-15;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
+1951421/2000;P1P1P1;Purchase Ordered;;2026-10-15;C24. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
 1951421/3000;P1P1P1;Purchase Confirmed;;2026-10-15;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
 1951421/4000;P1P1P1;Purchase Confirmed;;2026-10-15;C12. Bazin, Sandrine;2027-05-21;;2027-05-28;;Public;13;> Q1 2027;Commercial;VS_40W
 1951422/1000;P1P1P1;Purchase Ordered;;2026-10-15;C24. Bazin, Sandrine;2027-06-21;;2027-07-19;;Public;13;> Q1 2027;Commercial;VS_40W
@@ -5706,13 +5706,13 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1951423/3000;P1P1P1;Purchase Confirmed;;2026-10-16;C12. Bazin, Sandrine;2027-09-06;;2027-10-11;;Public;13;> Q1 2027;Commercial;VS_40W
 1951423/4000;P1P1P1;Purchase Confirmed;;2026-10-16;C12. Bazin, Sandrine;2027-09-06;;2027-10-11;;Public;13;> Q1 2027;Commercial;VS_40W
 1951424/1000;P1P1P1;Purchase Ordered;;2026-10-16;C24. Bazin, Sandrine;2027-09-27;;2027-11-02;;Public;13;> Q1 2027;Commercial;VS_40W
-1951424/2000;P1P1P1;Purchase Ordered;;2026-10-16;C24. Bazin, Sandrine;2027-09-27;;2027-11-02;;Public;13;> Q1 2027;Commercial;VS_40W
+1951424/2000;P1P1P1;Purchase Requisition;;2026-10-16;C24. Bazin, Sandrine;2027-09-27;;2027-11-02;;Public;13;> Q1 2027;Commercial;VS_40W
 1951424/3000;P1P1P1;Purchase Confirmed;;2026-10-16;C12. Bazin, Sandrine;2027-09-27;;2027-11-02;;Public;13;> Q1 2027;Commercial;VS_40W
 1951424/4000;P1P1P1;Purchase Confirmed;;2026-10-16;C12. Bazin, Sandrine;2027-09-27;;2027-11-02;;Public;13;> Q1 2027;Commercial;VS_40W
 1951425/1000;P1P1P1;Purchase Requisition;;2026-10-19;C24. Bazin, Sandrine;2027-10-22;;2027-11-26;;Public;13;> Q1 2027;Commercial;VS_40W
 1951425/2000;P1P1P1;Purchase Requisition;;2026-10-19;C24. Bazin, Sandrine;2027-10-22;;2027-11-26;;Public;13;> Q1 2027;Commercial;VS_40W
-1951425/3000;P1P1P1;Purchase Ordered;;2026-10-19;C12. Bazin, Sandrine;2027-10-22;;2027-11-26;;Public;13;> Q1 2027;Commercial;VS_40W
-1951425/4000;P1P1P1;Purchase Ordered;;2026-10-19;C12. Bazin, Sandrine;2027-10-22;;2027-11-26;;Public;13;> Q1 2027;Commercial;VS_40W
+1951425/3000;P1P1P1;Purchase Requisition;;2026-10-19;C12. Bazin, Sandrine;2027-10-22;;2027-11-26;;Public;13;> Q1 2027;Commercial;VS_40W
+1951425/4000;P1P1P1;Purchase Requisition;;2026-10-19;C12. Bazin, Sandrine;2027-10-22;;2027-11-26;;Public;13;> Q1 2027;Commercial;VS_40W
 1951426/1000;P1P1P1;Purchase Ordered;;2026-10-19;C24. Bazin, Sandrine;2028-03-30;;2028-05-11;;Public;13;> Q1 2027;Commercial;VS_40W
 1951426/2000;P1P1P1;Purchase Ordered;;2026-10-19;C24. Bazin, Sandrine;2028-03-30;;2028-05-11;;Public;13;> Q1 2027;Commercial;VS_40W
 1951426/3000;P1P1P1;Purchase Ordered;;2026-10-19;C12. Bazin, Sandrine;2028-03-30;;2028-05-11;;Public;13;> Q1 2027;Commercial;VS_40W
@@ -5727,7 +5727,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1951428/4000;P1P1P1;Production Planned;;2026-10-19;C12. Bazin, Sandrine;2028-07-03;;2028-08-04;;Public;13;> Q1 2027;Commercial;VS_40W
 1951500/1000;P1P1P1;Purchase Requisition;;2026-10-27;C22. Masse, Mickael;2027-04-27;;2027-05-11;;Assoco;13;> Q1 2027;Commercial;WF#76784_30W
 1951512/1000;P1P1P1;Production Ordered;;2026-10-29;C10. Jacquelin, Estelle;2026-12-17;;2027-01-07;;Assoco;13;27Q1;Commercial;VS_8W
-1951736/1000;P1P1P1;Stock (MRB);;;C35. Daligault, Gildas;2027-01-22;;2027-01-22;;Public;4;27Q1;Aftermarket;PDRN
+1951736/1000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-22;;2027-01-22;;Public;4;27Q1;Aftermarket;PDRN
 1951736/2000;P1P1P1;Purchase Confirmed;;2026-10-15;C92. Daligault, Gildas;;;;;Public;4;27Q1;Aftermarket;PDRN
 1951736/3000;P1P1P1;Production Planned;;;C92. Daligault, Gildas;;;;;Public;4;27Q1;Aftermarket;PDRN
 1951736/4000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-22;;2027-01-22;;Public;4;27Q1;Aftermarket;PDRN
@@ -5760,7 +5760,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1952558/14000;P1P1P1;Purchase Confirmed;;2026-10-27;C35. Daligault, Gildas;2027-01-08;;2027-02-25;;Public;6;27Q1;Commercial;WF#77447_20W
 1952558/15000;P1P1P1;Available in Stock;;2026-10-27;C35. Daligault, Gildas;2027-01-08;;2027-02-25;;Public;6;27Q1;Commercial;WF#77447_20W
 1952558/16000;P1P1P1;Available in Stock;;2026-10-27;C35. Daligault, Gildas;2027-01-08;;2027-02-25;;Public;6;27Q1;Commercial;WF#77447_20W
-1952558/17000;P1P1P1;Purchase Confirmed;;2026-10-28;C35. Daligault, Gildas;2027-01-08;;2027-02-25;;Public;6;27Q1;Commercial;WF#77447_20W
+1952558/17000;P1P1P1;Purchase in Transit;;2026-10-28;C35. Daligault, Gildas;2027-01-08;;2027-02-25;;Public;6;27Q1;Commercial;WF#77447_20W
 1952558/17010;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-08;;2027-02-25;;Public;6;27Q1;Commercial;WF#77447_20W
 1952558/17020;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-08;;2027-02-25;;Public;6;27Q1;Commercial;WF#77447_20W
 1952558/18000;P1P1P1;Purchase Confirmed;;2026-10-27;C35. Daligault, Gildas;2027-01-08;;2027-02-25;;Public;6;27Q1;Commercial;WF#77447_20W
@@ -5866,7 +5866,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1954072/70000;P1P1P1;Production Planned;;;C35. Daligault, Gildas;2027-09-24;;2028-01-26;;Public;4;> Q1 2027;Aftermarket;PDRN
 1954072/71000;P1P1PR;Production Planned;;2026-11-02;C35. Daligault, Gildas;2027-09-24;;2028-01-26;;Public;4;> Q1 2027;Aftermarket;PDRN
 1954072/72000;P1P1P1;Production Planned;;;C05. Jacquelin, Estelle;2027-09-24;;2028-01-26;;Public;4;> Q1 2027;Aftermarket;PDRN
-1954072/73000;P1P1P1;Purchase Confirmed;;;C92. Daligault, Gildas;2027-09-24;;2028-01-26;;Public;4;> Q1 2027;Aftermarket;PDRN
+1954072/73000;P1P1P1;Purchase Ordered;;;C92. Daligault, Gildas;2027-09-24;;2028-01-26;;Public;4;> Q1 2027;Aftermarket;PDRN
 1954072/74000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-09-24;;2028-01-26;;Public;4;> Q1 2027;Aftermarket;PDRN
 1954072/75000;P1P1P1;Incoming Insp.;;;C35. Daligault, Gildas;2027-09-24;;2028-01-26;;Public;4;> Q1 2027;Aftermarket;PDRN
 1954072/76000;P1P1P1;Production Planned;;;C35. Daligault, Gildas;2027-09-24;;2028-01-26;;Public;4;> Q1 2027;Aftermarket;PDRN
@@ -5892,9 +5892,9 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1954457/14000;P1P1P1;Purchase Requisition;;2026-11-03;C04. Masse, Mickael;2027-03-26;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
 1954457/15000;P1P1P1;Purchase Ordered;;2026-11-03;C04. Masse, Mickael;2027-03-26;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
 1954457/16000;P1P1P1;Purchase Ordered;;2026-11-05;C04. Masse, Mickael;2027-03-26;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
-1954457/17000;P1P1P1;Purchase Ordered;;2026-11-04;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
-1954457/18000;P1P1P1;Purchase Ordered;;2026-11-04;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
-1954457/19000;P1P1P1;Purchase Ordered;;2026-11-13;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
+1954457/17000;P1P1P1;Purchase Requisition;;2026-11-04;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
+1954457/18000;P1P1P1;Purchase Requisition;;2026-11-04;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
+1954457/19000;P1P1P1;Purchase Requisition;;2026-11-13;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
 1954457/20000;P1P1P1;Purchase Requisition;;2026-10-28;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
 1954457/21000;P1P1P1;Purchase Requisition;;2026-10-28;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
 1954457/22000;P1P1P1;Purchase Requisition;;2026-10-28;C02. Jacquelin, Estelle;2027-03-15;;2027-04-12;;Public;4;> Q1 2027;Commercial;WF#67190_24W
@@ -6567,17 +6567,17 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1962649/4000;P1P1P1;Purchase Requisition;;2026-11-23;C24. Bazin, Sandrine;2027-10-13;;2027-11-17;;Public;13;> Q1 2027;Commercial;VS_40W
 1962649/5000;P1P1P1;Purchase Requisition;;2026-11-23;C24. Bazin, Sandrine;2027-10-13;;2027-11-17;;Public;13;> Q1 2027;Commercial;VS_40W
 1962649/6000;P1P1P1;Purchase Ordered;;2026-11-23;C12. Bazin, Sandrine;2027-10-13;;2027-11-17;;Public;13;> Q1 2027;Commercial;VS_40W
-1962649/7000;P1P1P1;Purchase Ordered;;2026-11-23;C12. Bazin, Sandrine;2027-10-13;;2027-11-17;;Public;13;> Q1 2027;Commercial;VS_40W
-1962649/8000;P1P1P1;Purchase Ordered;;2026-11-23;C25. Bazin, Sandrine;2027-10-13;;2027-11-17;;Public;13;> Q1 2027;Commercial;VS_40W
+1962649/7000;P1P1P1;Purchase Requisition;;2026-11-23;C12. Bazin, Sandrine;2027-10-13;;2027-11-17;;Public;13;> Q1 2027;Commercial;VS_40W
+1962649/8000;P1P1P1;Purchase Requisition;;2026-11-23;C25. Bazin, Sandrine;2027-10-13;;2027-11-17;;Public;13;> Q1 2027;Commercial;VS_40W
 1962649/9000;P1P1P1;Purchase Requisition;;2026-11-23;C24. Bazin, Sandrine;2027-10-13;;2027-11-17;;Public;13;> Q1 2027;Commercial;VS_40W
 1962662/1000;P1P1P1;Purchase Requisition;;2026-11-24;C24. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
 1962662/2000;P1P1P1;Purchase Requisition;;2026-11-24;C24. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
 1962662/3000;P1P1P1;Purchase Requisition;;2026-11-24;C24. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
 1962662/4000;P1P1P1;Purchase Requisition;;2026-11-24;C24. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
 1962662/5000;P1P1P1;Purchase Requisition;;2026-11-24;C24. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
-1962662/6000;P1P1P1;Purchase Ordered;;2026-11-24;C12. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
-1962662/7000;P1P1P1;Purchase Ordered;;2026-11-24;C12. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
-1962662/8000;P1P1P1;Purchase Ordered;;2026-11-24;C25. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
+1962662/6000;P1P1P1;Purchase Requisition;;2026-11-24;C12. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
+1962662/7000;P1P1P1;Purchase Requisition;;2026-11-24;C12. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
+1962662/8000;P1P1P1;Purchase Requisition;;2026-11-24;C25. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
 1962662/9000;P1P1P1;Purchase Requisition;;2026-11-24;C24. Bazin, Sandrine;2027-10-21;;2027-11-18;;Public;13;> Q1 2027;Commercial;VS_40W
 1962663/1000;P1P1P1;Purchase Ordered;;2026-11-25;C24. Bazin, Sandrine;2028-01-21;;2028-02-18;;Public;13;> Q1 2027;Commercial;VS_10W
 1962663/2000;P1P1P1;Purchase Ordered;;2026-11-25;C24. Bazin, Sandrine;2028-01-21;;2028-02-18;;Public;13;> Q1 2027;Commercial;VS_10W
@@ -7262,7 +7262,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1968270/6000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-06-18;;2027-06-18;;Public;13;;Aftermarket;PDRN
 1968270/7000;P1P1P1;Purchase Requisition;;;C92. Daligault, Gildas;2027-04-30;;2027-08-31;;Public;13;;Aftermarket;PDRN
 1968270/8000;P1P1P1;Production Planned;;;C35. Daligault, Gildas;2027-04-30;;2027-08-31;;Public;13;;Aftermarket;PDRN
-1968298/1000;P1P1SP;Engineering;ENGR;;C30. Masse, Mickael;2027-06-15;;2027-06-29;;Public;13;;Commercial;WF#80906_30W
+1968298/1000;P1P1SP;Engineering;;2026-12-25;C30. Masse, Mickael;2027-06-15;;2027-06-29;;Public;13;;Commercial;WF#80906_30W
 1968298/2000;P1P1P1;;;2026-12-15;C35. Daligault, Gildas;;;;;Public;13;;Commercial;WF#80906_30W
 1968298/2010;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;13;;Commercial;WF#80906_30W
 1968298/2020;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;13;;Commercial;WF#80906_30W
@@ -7330,7 +7330,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1968737/20000;P1P1P1;Purchase Ordered;;;C35. Daligault, Gildas;2027-01-15;;2027-03-03;;Public;4;;Aftermarket;
 1968737/22000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-08;;2027-03-03;;Public;4;;Aftermarket;
 1968737/23000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2026-12-31;;2027-03-03;;Public;4;;Aftermarket;
-1968737/26000;P1P1P1;Purchase Requisition;;;C35. Daligault, Gildas;2027-01-08;;2027-03-03;;Public;4;;Aftermarket;
+1968737/26000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-08;;2027-03-03;;Public;4;;Aftermarket;
 1968737/28000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-28;;2027-03-03;;Public;4;;Aftermarket;
 1968737/30000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-08;;2027-03-03;;Public;4;;Aftermarket;
 1968737/32000;P1P1P1;Purchase Requisition;;;C35. Daligault, Gildas;2027-01-08;;2027-03-03;;Public;4;;Aftermarket;
@@ -7372,13 +7372,13 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1968737/115000;P1P1P1;Available in Stock;;2026-12-14;C09. Machining;2027-01-08;;2027-03-03;;Public;4;;Aftermarket;
 1968741/1000;P1P1P1;Production Planned;;2026-12-22;C08. Machining;;;;;Public;4;;Aftermarket;PDRN
 1968741/2000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
-1968741/3000;P1P1P1;Available in Stock;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1968741/3000;P1P1P1;Production Planned;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
 1968744/1000;P1P1P1;Purchase Ordered;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
 1968744/2000;P1P1P1;Purchase Requisition;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
 1968744/3000;P1P1P1;Production Planned;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
 1968780/2000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-03-09;;2027-05-18;;Public;4;;Aftermarket;
 1968780/3000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-02-19;;2027-03-09;;Public;4;;Aftermarket;
-1968794/1000;P1P1SP;Engineering;;2026-12-21;C02. Jacquelin, Estelle;2027-01-18;;2027-02-15;;Assoco;13;;Aftermarket;VS_8W
+1968794/1000;P1P1SP;Purchase Confirmed;;2026-12-21;C02. Jacquelin, Estelle;2027-01-18;;2027-02-15;;Assoco;13;;Aftermarket;VS_8W
 1968794/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Assoco;13;;Aftermarket;VS_8W
 1969116/1000;RNP1RN;Engineering;ENGR;;C35. Daligault, Gildas;2027-04-22;;2027-05-20;;Public;4;;Aftermarket;EM_22W
 1969127/1000;P1P1RN;Engineering;ENGR;;C02. Jacquelin, Estelle;2027-04-30;;2027-06-18;;Assoco;13;;Commercial;EM_27W
@@ -7426,12 +7426,12 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1969386/1000;P1P1SP;Purchase Confirmed;;2026-12-15;C24. Bazin, Sandrine;2027-02-18;;2027-02-25;;Public;4;;Commercial;WF#78343_10W
 1969407/1000;P1P1RB;Purchase Requisition;;;C25. Bazin, Sandrine;2027-02-08;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
 1969407/2000;P1P1RB;Purchase Requisition;;;C25. Bazin, Sandrine;2027-02-08;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
-1969407/3000;P1P1SP;Engineering;ENGR;;C26. Bazin, Sandrine;2027-01-18;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
+1969407/3000;P1P1SP;Engineering;;2026-12-25;C26. Bazin, Sandrine;2027-01-18;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
 1969407/4000;P1P1SP;Purchase Confirmed;;2026-12-23;C25. Bazin, Sandrine;2027-02-08;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
 1969407/5000;P1P1SP;Purchase Requisition;;2026-12-23;C25. Bazin, Sandrine;2027-02-08;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
 1969407/6000;P1P1SP;Purchase Confirmed;;2026-12-23;C03. Jacquelin, Estelle;2027-02-08;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
 1969407/7000;P1P1SP;Purchase Confirmed;;2026-12-23;C03. Jacquelin, Estelle;2027-02-08;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
-1969407/8000;P1P1SP;Engineering;ENGR;;C26. Bazin, Sandrine;2027-01-18;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
+1969407/8000;P1P1SP;Engineering;;2026-12-25;C26. Bazin, Sandrine;2027-01-18;;2027-02-16;;Public;4;;Commercial;WF#86619_10W
 1969416/1000;P1P1SP;Purchase Requisition;;2026-12-16;C16. Masse, Mickael;2027-02-15;;2027-03-08;;Public;6;;Aftermarket;WF#86162_12W
 1969416/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;WF#86162_12W
 1969419/1000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2026-12-16;;2026-12-16;;Assoco;13;;;
@@ -7461,13 +7461,13 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1969900/1000;P1P1P1;Purchase Ordered;;2026-12-18;C10. Jacquelin, Estelle;2027-04-19;;2027-05-31;;Assoco;6;;Commercial;
 1969923/1000;P1P1P1;Shipping;;;C03. Jacquelin, Estelle;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
 1969923/2000;P1P1P1;Shipping;;;C03. Jacquelin, Estelle;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
-1969963/1000;P1P1SP;Engineering;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
-1969963/2000;P1P1SP;Engineering;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
-1969963/3000;P1P1SP;Engineering;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
-1969963/4000;P1P1SP;Engineering;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
-1969963/5000;P1P1SP;Engineering;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
-1969963/6000;P1P1SP;Engineering;;2026-12-18;C24. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
-1969963/7000;P1P1SP;Engineering;;2026-12-18;C24. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
+1969963/1000;P1P1SP;Production Planned;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
+1969963/2000;P1P1SP;Production Planned;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
+1969963/3000;P1P1SP;Production Planned;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
+1969963/4000;P1P1SP;Production Planned;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
+1969963/5000;P1P1SP;Production Planned;;2026-12-18;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
+1969963/6000;P1P1SP;Purchase Confirmed;;2026-12-18;C24. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
+1969963/7000;P1P1SP;Purchase Confirmed;;2026-12-18;C24. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
 1969963/8000;P1P1P1;Production Ordered;;;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
 1969963/9000;P1P1P1;Production Ordered;;;C25. Bazin, Sandrine;2027-01-11;;2027-01-26;;Public;4;;Aftermarket;EM_6W
 1969963/10000;P1P1P1;Production Ordered;;;C25. Bazin, Sandrine;2027-01-18;;2027-01-26;;Public;4;;Aftermarket;EM_6W
@@ -7508,11 +7508,11 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1970104/19000;P1P1P1;Purchase Ordered;;2026-12-20;C02. Jacquelin, Estelle;;;;;Public;4;;Commercial;WF#86713_19W
 1970202/1000;P1P1P1;Purchase Requisition;;2026-12-17;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
 1970203/1000;P1P1SP;Engineering;ENGR;;C25. Bazin, Sandrine;;;;;Public;4;;Aftermarket;VS_6W
-1970207/1000;P1P1SP;Engineering;ENGR;;C24. Bazin, Sandrine;2027-03-01;;2027-03-08;;Public;13;;Commercial;WF#86311_12W
+1970207/1000;P1P1SP;Engineering;;2026-12-25;C24. Bazin, Sandrine;2027-03-01;;2027-03-08;;Public;13;;Commercial;WF#86311_12W
 1970207/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;13;;Commercial;WF#86311_12W
 1970207/3000;P1P1P1;Charges;;;C92. Daligault, Gildas;;;;;Public;13;;Commercial;WF#86311_12W
 1970209/1000;P1P1NM;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Commercial;EM_22W
-1970210/1000;P1P1SP;Engineering;ENGR;;C23. Masse, Mickael;;;;;Public;13;;Commercial;WF#75590_36W
+1970210/1000;P1P1SP;Engineering;;2026-12-25;C23. Masse, Mickael;;;;;Public;13;;Commercial;WF#75590_36W
 1970221/1000;P1P1NM;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Assoco;13;;Commercial;WF#86433_7W
 1970295/1000;P1P1MP;Engineering;ENGR;;C26. Bazin, Sandrine;;;;;Assoco;13;;Commercial;VS_40W
 1970295/2000;P1P1SP;Engineering;ENGR;;C26. Bazin, Sandrine;;;;;Assoco;13;;Commercial;VS_40W
@@ -7525,7 +7525,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1970295/9000;P1P1SP;Engineering;ENGR;;C26. Bazin, Sandrine;;;;;Assoco;13;;Commercial;VS_40W
 1970304/1000;P1P1P1;Purchase Requisition;;;C24. Bazin, Sandrine;;;;;Public;6;;Aftermarket;VS_8W
 1970304/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;VS_8W
-1970309/1000;P1P1P1;Engineering;ENGR;;C24. Bazin, Sandrine;;;;;Public;6;;Aftermarket;VS_8W
+1970309/1000;P1P1P1;Purchase Requisition;;2026-12-25;C24. Bazin, Sandrine;;;;;Public;6;;Aftermarket;VS_8W
 1970309/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;VS_8W
 1970417/1000;P1P1RN;Engineering;ENGR;;C01. Masse, Mickael;;;;;Assoco;13;;Commercial;WF#81861_47W
 1970417/2000;P1P1ZZ;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Assoco;13;;Commercial;WF#81861_47W
@@ -7533,7 +7533,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1970649/1000;RNP1RN;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Assoco;6;;Commercial;VS_8W
 1970659/1000;P1P1FT;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Nuclear;PDRN
 1970659/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;4;;Nuclear;PDRN
-1970662/1000;P1P1SP;Engineering;ENGR;;C02. Jacquelin, Estelle;;;;;Public;6;;Commercial;WF#80522_12W
+1970662/1000;P1P1SP;Purchase Ordered;;2026-12-25;C02. Jacquelin, Estelle;;;;;Public;6;;Commercial;WF#80522_12W
 1970664/1000;P1P1P1;Production Planned;;;C24. Bazin, Sandrine;;;;;Public;4;;Aftermarket;VS_6W
 1970664/2000;P1P1P1;Production Planned;;;C24. Bazin, Sandrine;;;;;Public;4;;Aftermarket;VS_6W
 1970675/1000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-08;;2027-01-08;;Public;4;;Commercial;
@@ -7556,7 +7556,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1970784/1000;P1P1RB;Production Planned;;;C24. Bazin, Sandrine;2027-01-19;;2027-01-26;;Public;4;;Aftermarket;VS_6W
 1970792/1000;P1P1P1;Production Released;;;C07. Jacquelin, Estelle;2026-12-31;;2026-12-31;;Public;4;;Aftermarket;
 1970792/2000;P1P1P1;Production Released;;;C07. Jacquelin, Estelle;2026-12-31;;2026-12-31;;Public;4;;Aftermarket;
-1970806/1000;P1P1SP;Engineering;ENGR;;C02. Jacquelin, Estelle;;;;;Public;4;;Aftermarket;VS_8W
+1970806/1000;P1P1SP;Purchase Ordered;;2026-12-25;C02. Jacquelin, Estelle;;;;;Public;4;;Aftermarket;VS_8W
 1970847/1000;P1P1NM;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Commercial;VS_8W
 1971035/1000;P1P1P1;Shipping;;;C35. Daligault, Gildas;2026-12-31;;2026-12-31;;Public;6;;Aftermarket;PDRN
 1971035/2000;P1P1P1;Shipping;;;C26. Bazin, Sandrine;2026-12-31;;2026-12-31;;Public;6;;Aftermarket;PDRN
@@ -7583,7 +7583,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1971187/1000;P1P1P1;Production Released;;;C07. Jacquelin, Estelle;2026-12-31;;2027-01-08;;Public;4;;Aftermarket;
 1971187/2000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2026-12-31;;2027-01-08;;Public;4;;Aftermarket;
 1971200/1000;P1P1SP;Engineering;ENGR;;C02. Jacquelin, Estelle;;;;;Assoco;13;;Commercial;EM_26W
-1971224/1000;P1P1SP;Engineering;ENGR;;C04. Masse, Mickael;;;;;Public;6;;Commercial;VS_10W
+1971224/1000;P1P1SP;Purchase Ordered;;2026-12-25;C04. Masse, Mickael;;;;;Public;6;;Commercial;VS_10W
 1971493/1000;P1P1P1;Incoming Insp.;;2026-12-24;C03. Jacquelin, Estelle;;;;;Public;4;;Aftermarket;VS_5W
 1971494/1000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;VS_6W
 1971498/1000;RNP1RN;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;VS_8W
@@ -7662,15 +7662,15 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1971726/92000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2026-12-30;;2027-01-15;;Public;4;;Aftermarket;
 1971726/95000;P1P1P1;Purchase in Transit;;;C35. Daligault, Gildas;2026-12-30;;2027-01-15;;Public;4;;Aftermarket;
 1971726/99000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2026-12-30;;2027-01-15;;Public;4;;Aftermarket;
-1971988/1000;P1P1SP;Engineering;ENGR;;C03. Jacquelin, Estelle;;;;;Assoco;13;;Commercial;WF#67320_14W
-1971988/2000;P1P1SP;Engineering;ENGR;;C03. Jacquelin, Estelle;;;;;Assoco;13;;Commercial;WF#67320_14W
-1971988/3000;P1P1SP;Engineering;ENGR;;C03. Jacquelin, Estelle;;;;;Assoco;13;;Commercial;WF#67320_14W
+1971988/1000;P1P1SP;Engineering;;2026-12-25;C03. Jacquelin, Estelle;;;;;Assoco;13;;Commercial;WF#67320_14W
+1971988/2000;P1P1SP;Engineering;;2026-12-25;C03. Jacquelin, Estelle;;;;;Assoco;13;;Commercial;WF#67320_14W
+1971988/3000;P1P1SP;Engineering;;2026-12-25;C03. Jacquelin, Estelle;;;;;Assoco;13;;Commercial;WF#67320_14W
 1971988/4000;P1P1SP;Engineering;ENGR;;C25. Bazin, Sandrine;;;;;Assoco;13;;Commercial;WF#67320_14W
 1971988/5000;P1P1RN;Engineering;ENGR;;C24. Bazin, Sandrine;;;;;Assoco;13;;Commercial;WF#67320_14W
-1971988/6000;P1P1SP;Engineering;ENGR;;C22. Masse, Mickael;;;;;Assoco;13;;Commercial;WF#67320_14W
+1971988/6000;P1P1SP;Engineering;;2026-12-25;C22. Masse, Mickael;;;;;Assoco;13;;Commercial;WF#67320_14W
 1971988/7000;P1P1SP;Engineering;ENGR;;C24. Bazin, Sandrine;;;;;Assoco;13;;Commercial;WF#67320_14W
 1971988/8000;P1P1RN;Engineering;ENGR;;C24. Bazin, Sandrine;;;;;Assoco;13;;Commercial;WF#67320_14W
-1972046/1000;P1P1SP;Engineering;ENGR;;C25. Bazin, Sandrine;;;;;Public;6;;Commercial;VS_8W
+1972046/1000;P1P1SP;Engineering;;2026-12-25;C25. Bazin, Sandrine;;;;;Public;6;;Commercial;VS_8W
 1972046/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;6;;Commercial;VS_8W
 1972135/1000;P1P1RN;Engineering;ENGR;;C01. Masse, Mickael;;;;;Assoco;13;;Commercial;WF#81861_47W
 1972136/1000;RNP1RN;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Commercial;WF#86712_9W
@@ -7713,7 +7713,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1972261/1000;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
 1972261/2000;P1P1P1;Available in Stock;;;C24. Bazin, Sandrine;;;;;Public;4;;Aftermarket;
 1972261/3000;P1P1P1;Available in Stock;;;C24. Bazin, Sandrine;;;;;Public;4;;Aftermarket;
-1972261/4000;P1P1P1;Purchase Ordered;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1972261/4000;P1P1P1;Purchase Requisition;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
 1972261/5000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
 1972512/1000;RNP1RN;Engineering;ENGR;;C02. Jacquelin, Estelle;;;;;Public;13;;Commercial;WF#83760_24W
 1972512/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;13;;Commercial;WF#83760_24W
@@ -7811,225 +7811,225 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1973031/1000;P1P1P1;Engineering;ENGR;;C10. Jacquelin, Estelle;;;;;Public;4;;Aftermarket;WF#52323_12W
 1973081/1000;RNP1RN;Engineering;ENGR;;C03. Jacquelin, Estelle;;;;;Public;13;;Commercial;WF#84832_12W
 1973081/2000;RNP1RN;Engineering;ENGR;;C03. Jacquelin, Estelle;;;;;Public;13;;Commercial;WF#84832_12W
-1973086/1000;P1P1ZZ;Booking;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/2000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/3000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/4000;P1P1ZZ;Booking;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/5000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/6000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/7000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/8000;P1P1PR;Booking;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/9000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/10000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/11000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/12000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/13000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/14000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/15000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/16000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/17000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/18000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/19000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/20000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/21000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/22000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/23000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/24000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/25000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/26000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/27000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/28000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/29000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/30000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/31000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/32000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/33000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/34000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/35000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/36000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/37000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/38000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/39000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/40000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/41000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/42000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/43000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/44000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/45000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/46000;P1P1P1;Booking;;;C07. Jacquelin, Estelle;;;;;Public;4;;Aftermarket;
-1973086/47000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/48000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/49000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/50000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/51000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/52000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/53000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/54000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/55000;P1P1P1;Booking;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/56000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/57000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/58000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/59000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/60000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/61000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/62000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/63000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/64000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/65000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/66000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/67000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/68000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/69000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/70000;P1P1P1;Booking;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/71000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/72000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/73000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/74000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/75000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/76000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/77000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/78000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/79000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/80000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/81000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/82000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/83000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/84000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/85000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/86000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/87000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/88000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/89000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/90000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/91000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/92000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/93000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/94000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/95000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/96000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/97000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/98000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/99000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/100000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/101000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/102000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973086/103000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/104000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/105000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/106000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/107000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/108000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973086/109000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/1000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/2000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/3000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/4000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/5000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/6000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/7000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/8000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/9000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/10000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/11000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/12000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/13000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/14000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/15000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/16000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/17000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/18000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/19000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/20000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/21000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/22000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/23000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/24000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973087/25000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973087/26000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/27000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/28000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/29000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/30000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/31000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/32000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/33000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/34000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/35000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/36000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/37000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/38000;P1P1P1;Booking;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/39000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/40000;P1P1P1;Booking;;;C08. Machining;;;;;Public;4;;Aftermarket;
-1973087/41000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/42000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/43000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/44000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/45000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/46000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/47000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/48000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/49000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/50000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/51000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/52000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/53000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/54000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/55000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/56000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/57000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/58000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/59000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/60000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/61000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/62000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/63000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/64000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/65000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/66000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/67000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/68000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/69000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/70000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/71000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/72000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/73000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/74000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/75000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/76000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/77000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/78000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/79000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/80000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/81000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/82000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/83000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/84000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/85000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/86000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/87000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/88000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/89000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/90000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/91000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/92000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/93000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/94000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/95000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/96000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/97000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/98000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/99000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/100000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/101000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/102000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/103000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/104000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/105000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/106000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/107000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/108000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/109000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
-1973087/110000;P1P1P1;Booking;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/1000;P1P1ZZ;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/2000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/3000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/4000;P1P1ZZ;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/5000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/6000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/7000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/8000;P1P1PR;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/9000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/10000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/11000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/12000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/13000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/14000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/15000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/16000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/17000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/18000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/19000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/20000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/21000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/22000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/23000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/24000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/25000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/26000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/27000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/28000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/29000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/30000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/31000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/32000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/33000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/34000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/35000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/36000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/37000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/38000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/39000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/40000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/41000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/42000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/43000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/44000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/45000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/46000;P1P1P1;;;;C07. Jacquelin, Estelle;;;;;Public;4;;Aftermarket;
+1973086/47000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/48000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/49000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/50000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/51000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/52000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/53000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/54000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/55000;P1P1P1;;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/56000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/57000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/58000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/59000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/60000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/61000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/62000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/63000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/64000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/65000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/66000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/67000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/68000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/69000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/70000;P1P1P1;;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/71000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/72000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/73000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/74000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/75000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/76000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/77000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/78000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/79000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/80000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/81000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/82000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/83000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/84000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/85000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/86000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/87000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/88000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/89000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/90000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/91000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/92000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/93000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/94000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/95000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/96000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/97000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/98000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/99000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/100000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/101000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/102000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973086/103000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/104000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/105000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/106000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/107000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/108000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973086/109000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/1000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/2000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/3000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/4000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/5000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/6000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/7000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/8000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/9000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/10000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/11000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/12000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/13000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/14000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/15000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/16000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/17000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/18000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/19000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/20000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/21000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/22000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/23000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/24000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973087/25000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973087/26000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/27000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/28000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/29000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/30000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/31000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/32000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/33000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/34000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/35000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/36000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/37000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/38000;P1P1P1;;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/39000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/40000;P1P1P1;;;;C08. Machining;;;;;Public;4;;Aftermarket;
+1973087/41000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/42000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/43000;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/44000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/45000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/46000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/47000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/48000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/49000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/50000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/51000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/52000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/53000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/54000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/55000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/56000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/57000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/58000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/59000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/60000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/61000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/62000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/63000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/64000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/65000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/66000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/67000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/68000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/69000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/70000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/71000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/72000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/73000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/74000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/75000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/76000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/77000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/78000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/79000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/80000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/81000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/82000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/83000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/84000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/85000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/86000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/87000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/88000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/89000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/90000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/91000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/92000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/93000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/94000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/95000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/96000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/97000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/98000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/99000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/100000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/101000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/102000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/103000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/104000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/105000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/106000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/107000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/108000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/109000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
+1973087/110000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
 1973087/111000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;
 1973105/1000;P1P1P1;Purchase Requisition;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
 1973105/2000;P1P1P1;Charges;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
@@ -8061,6 +8061,30 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 1973107/22000;P1P1P1;;;;C92. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
 1973107/23000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
 1973107/24000;P1P1P1;;;;C09. Machining;;;;;Public;4;;Aftermarket;PDRN
+1973141/1000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973141/2000;P1P1P1;Charges;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973141/3000;P1P1P1;Charges;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973143/1000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973143/2000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973143/3000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973143/4000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973143/5000;P1P1P1;;;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973148/1000;P1P1ZZ;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973148/2000;P1P1ZZ;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973152/1000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973152/2000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973152/3000;P1P1P1;Charges;ENGR;;C35. Daligault, Gildas;;;;;Public;4;;Aftermarket;PDRN
+1973162/1000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973162/2000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973162/3000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973162/4000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973162/5000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973162/6000;P1P1P1;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973162/7000;P1P1P1;Charges;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973162/8000;P1P1P1;Charges;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973164/1000;P1P1ZZ;Engineering;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973164/2000;P1P1P1;Charges;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
+1973164/3000;P1P1P1;Charges;ENGR;;C35. Daligault, Gildas;;;;;Public;6;;Aftermarket;PDRN
 46227597/3000;P1P1P1;Purchase Confirmed;;;C07. Jacquelin, Estelle;2027-01-08;;2027-01-22;;Assoco;13;26W51;Aftermarket;
 46228831/16000;P1P1P1;Production Released;;;C02. Jacquelin, Estelle;2026-12-31;;2026-12-31;;Assoco;6;26W51;Aftermarket;
 46234331/9000;P1P1P1;Production Released;;;C08. Machining;2027-01-15;;2027-01-22;;Assoco;13;27Q1;Aftermarket;
@@ -8394,7 +8418,7 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 6050753015/10;P1P1P1;;;;C35. Daligault, Gildas;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
 6050753055/10;P1P1P1;Production Released;;;C24. Bazin, Sandrine;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
 6050753148/10;P1P1P1;;;;C08. Machining;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
-6050753252/10;P1P1P1;Purchase Requisition;;;C35. Daligault, Gildas;2027-01-15;;2027-01-15;;Assoco;13;;Aftermarket;
+6050753252/10;P1P1P1;Purchase Confirmed;;;C35. Daligault, Gildas;2027-01-15;;2027-01-15;;Assoco;13;;Aftermarket;
 6050753276/10;P1P1P1;;;;C35. Daligault, Gildas;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
 6050753276/20;P1P1P1;;;;C35. Daligault, Gildas;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
 6050753276/30;P1P1P1;;;;C35. Daligault, Gildas;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
@@ -8406,3 +8430,10 @@ CODE;MATSTA;STAGE;ENGBLK;ENGREL;MRPCTRL;SMAD;SMADPER;PMAD;PMADPER;CUSTCLASS;LAG;
 6050753343/10;P1P1P1;;;;C35. Daligault, Gildas;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
 6050753345/10;P1P1P1;;;;C35. Daligault, Gildas;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
 6050753346/10;P1P1P1;;;;C35. Daligault, Gildas;2026-12-31;;2026-12-31;;Assoco;13;;Aftermarket;
+6050753390/10;P1P1P1;Available in Stock;;;C26. Bazin, Sandrine;2027-01-01;;2027-01-01;;Assoco;13;;Aftermarket;
+6050753390/20;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2026-09-11;;2026-09-11;;Assoco;13;;Aftermarket;
+6050753390/30;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-01;;2027-01-01;;Assoco;13;;Aftermarket;
+6050753390/40;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-01-01;;2027-01-01;;Assoco;13;;Aftermarket;
+6050753423/10;P1P1P1;Available in Stock;;;C35. Daligault, Gildas;2027-03-24;;2027-03-24;;Assoco;13;;Aftermarket;
+6050753423/20;P1P1P1;Production Planned;;;C35. Daligault, Gildas;2027-04-26;;2027-04-26;;Assoco;13;;Aftermarket;
+6050753423/30;P1P1P1;Production Planned;;;C35. Daligault, Gildas;2027-04-26;;2027-04-26;;Assoco;13;;Aftermarket;
